@@ -1,6 +1,7 @@
 import asyncio
-import tempfile
 import os
+import sys
+import tempfile
 
 ALLOWED_MODULES = {
     "math", "random", "json", "re", "collections", "itertools", "datetime",
